@@ -1,0 +1,92 @@
+.box-style {
+  background-color: #242221;
+  /* พื้นหลังสีเทาอ่อน */
+}
+
+.box-style2 {
+  background-color: #ffffff;
+  /* พื้นหลังสีเทาอ่อน */
+}
+
+body {
+  background-color: #ff914d;
+}
+
+.indent {
+  text-indent: 3em;
+  /* ย่อหน้า 2 ตัวอักษร */
+}
+
+/* 1. พื้นหลังในส่วน header เป็นสี #242221 และตัวอักษรเป็นสีขาว ตอนเปิด */
+/* ใช้คลาส .accordion-button:not(.collapsed) เพื่อเลือกปุ่มที่ถูกเปิดอยู่ */
+.accordion-button:not(.collapsed) {
+  background-color: #242221;
+  /* สีพื้นหลังตามที่ต้องการ */
+  color: white;
+  /* สีตัวอักษรเป็นสีขาว */
+  box-shadow: none;
+  /* ลบ box-shadow ที่อาจมีของ Bootstrap ออก หากไม่ต้องการ */
+}
+
+/* ปรับสีไอคอนลูกศรเมื่อเปิด (ถ้าจำเป็น) */
+.accordion-button:not(.collapsed)::after {
+  filter: invert(1);
+  /* ทำให้ไอคอนลูกศรเป็นสีขาว */
+}
+
+.white-text {
+  color: white;
+  /* หรือ color: #ffffff; */
+}
+
+h1 {
+  font-family: 'Playpen Sans Thai', cursive;
+  font-weight: 600;
+  color: #e7540e;
+}
+
+h3 {
+  font-family: 'Playpen Sans Thai', cursive;
+  font-weight: 500;
+  color: #e7540e;
+  text-decoration: underline;
+}
+
+h4 {
+  font-family: 'Playpen Sans Thai', cursive;
+  font-weight: 200;
+}
+
+.h4-style {
+  font-family: 'Playpen Sans Thai', cursive;
+  font-weight: 200;
+  /* Extralight */
+}
+
+h5 {
+  font-family: 'IBM Plex Sans Thai Looped', sans-serif;
+  font-weight: 500;
+}
+
+p {
+  font-family: 'IBM Plex Sans Thai Looped', sans-serif;
+  font-weight: 300;
+}
+
+.strong-text {
+  font-family: 'IBM Plex Sans Thai Looped', sans-serif;
+  font-weight: 500;
+  /* Medium */
+}
+
+/* สีตัวอักษรลิงค์ไปชื่อผู้แต่งหนังสือ*/
+.author-link a {
+  color: black;
+  /* สีข้อความเป็นสีดำ */
+
+  /* แก้ไข: ใช้ 500 (Medium) เพื่อให้ "หนาไม่เยอะ" */
+  font-weight: 500;
+
+  text-decoration: underline;
+  /* ขีดเส้นใต้ข้อความ */
+}
